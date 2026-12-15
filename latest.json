@@ -1,0 +1,7 @@
+{
+  "versionCode": 4,
+  "versionName": "0.3.0",
+  "apkUrl": "https://raw.githubusercontent.com/karanbhadja003-cloud/MealLoop/main/apk/MealLoop-0.3.0.apk",
+  "sha256": "0da49215c105456b94e7b1b1d92958d835b92b999a0d5816261d138ebecdee36",
+  "notes": "Updates now install from inside the app. Includes phase 2: grocery list, shop mode, prices and the monthly budget."
+}

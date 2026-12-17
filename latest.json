@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "0.6.0",
-  "apkUrl": "https://raw.githubusercontent.com/karanbhadja003-cloud/MealLoop/main/apk/MealLoop-0.6.0.apk",
-  "sha256": "415cc76020171a6f6e1b27e8aaba22c871257049a0190968755865e0309d46c9",
-  "notes": "Phase 5: backup and restore, month summary, recipe editor, and a home screen widget for today's meals."
+  "versionCode": 9,
+  "versionName": "0.6.1",
+  "apkUrl": "https://raw.githubusercontent.com/karanbhadja003-cloud/MealLoop/main/apk/MealLoop-0.6.1.apk",
+  "sha256": "8560f4ced62101c2ab380b2fb137781a5249d3791cbca2ccf14fd16633799ffe",
+  "notes": "Fixes product and receipt scans failing with the free models (they ran out of room while thinking)."
 }

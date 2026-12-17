@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "0.4.0",
-  "apkUrl": "https://raw.githubusercontent.com/karanbhadja003-cloud/MealLoop/main/apk/MealLoop-0.4.0.apk",
-  "sha256": "86c5919117b81f58597433eca6b972379d9a568ab3cf24800238d1bf75caf543",
-  "notes": "Add pantry items by photo: snap the pack and its date, check the details, save. Needs an OpenRouter API key in Settings."
+  "versionCode": 6,
+  "versionName": "0.4.1",
+  "apkUrl": "https://raw.githubusercontent.com/karanbhadja003-cloud/MealLoop/main/apk/MealLoop-0.4.1.apk",
+  "sha256": "e4e8af2706229feed0a1f414467fa61387077067b674b60102a2afaab0624643",
+  "notes": "Free photo scanning (Gemma 4 / Nemotron, 50 a day). New: Scan receipt in Shop puts real prices into the budget and price list."
 }

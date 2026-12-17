@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "0.4.1",
-  "apkUrl": "https://raw.githubusercontent.com/karanbhadja003-cloud/MealLoop/main/apk/MealLoop-0.4.1.apk",
-  "sha256": "e4e8af2706229feed0a1f414467fa61387077067b674b60102a2afaab0624643",
-  "notes": "Free photo scanning (Gemma 4 / Nemotron, 50 a day). New: Scan receipt in Shop puts real prices into the budget and price list."
+  "versionCode": 7,
+  "versionName": "0.5.0",
+  "apkUrl": "https://raw.githubusercontent.com/karanbhadja003-cloud/MealLoop/main/apk/MealLoop-0.5.0.apk",
+  "sha256": "a5c02daecf57807d89e6b3794397d326db6ed79e08b70fb9581e87a21cbfae2b",
+  "notes": "Phase 4: use-by alerts 2 days before and on the day, a Cook this first card on Today, and a cooking streak."
 }
